@@ -1,6 +1,6 @@
 # Game.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-22 | 共 1297 条
-# 来源（合并去重，冲突裁决：后缀集优先，精确集同名项剔除）:
+# 更新: 2026-12-22 | 共 1293 条
+# 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
 #   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/games.yaml (1211 条)
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Game/Game.list (612 条)
 no_resolve: true
@@ -165,7 +165,6 @@ domain_suffix_set:
 - 'anthemgame.com'
 - 'anthemthegame.com'
 - 'apexlegends.com'
-- 'api-priconne-redive.cygames.jp'
 - 'appeeres.com'
 - 'arcaea.cn'
 - 'arcane.com'
@@ -292,7 +291,6 @@ domain_suffix_set:
 - 'crsed.net'
 - 'crysis.jp'
 - 'csgo.com.cn'
-- 'csgo.wmsj.cn'
 - 'cubicmotion.com'
 - 'cubicodyssey.game'
 - 'curseforge.com'
@@ -332,7 +330,6 @@ domain_suffix_set:
 - 'doom.com'
 - 'dota2.com'
 - 'dota2.com.cn'
-- 'dota2.wmsj.cn'
 - 'dragonage.com'
 - 'dragonagekeep.com'
 - 'dragonagemovie.com'
@@ -751,7 +748,6 @@ domain_suffix_set:
 - 'nzsiteres.com'
 - 'offworldindustries.com'
 - 'offworldindustries.net'
-- 'omotenashi.cygames.jp'
 - 'oojsq.com'
 - 'op.gg'
 - 'opgg-static.akamaized.net'

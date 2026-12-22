@@ -1,6 +1,6 @@
 # LAN.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
 # 更新: 2026-12-22 | 共 160 条
-# 来源（合并去重，冲突裁决：后缀集优先，精确集同名项剔除）:
+# 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
 #   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/private.yaml (148 条)
 #   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/lancidr.txt (28 条)
 no_resolve: true

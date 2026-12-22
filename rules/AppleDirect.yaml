@@ -1,15 +1,12 @@
 # AppleDirect.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-22 | 共 172 条
-# 来源（合并去重，冲突裁决：后缀集优先，精确集同名项剔除）:
+# 更新: 2026-12-22 | 共 169 条
+# 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
 #   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/apple-cn.yaml (169 条)
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-cn.yaml (165 条)
 no_resolve: true
 domain_set:
-- 'amp-api-updates.apps.apple.com'
 - 'api.smoot.apple.cn'
 - 'appleintelligencefeedback.care.apple.com'
-- 'bag-cdn.itunes-apple.com.akadns.net'
-- 'is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net'
 domain_suffix_set:
 - 'a1.mzstatic.com'
 - 'a2.mzstatic.com'

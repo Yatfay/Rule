@@ -1,6 +1,6 @@
 # Telegram.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-22 | 共 51 条
-# 来源（合并去重，冲突裁决：后缀集优先，精确集同名项剔除）:
+# 更新: 2026-12-22 | 共 45 条
+# 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
 #   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/telegram.yaml (40 条)
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Telegram/Telegram.list (35 条)
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.yaml (21 条)
@@ -50,15 +50,9 @@ ip_cidr_set:
 - '196.55.216.167/32'
 - '2001:67c:4e8::/48'
 - '2001:b28:f23c::/47'
-- '2001:b28:f23d::/48'
 - '2001:b28:f23f::/48'
 - '2a0a:f280::/29'
-- '2a0a:f280::/32'
 - '5.28.192.0/18'
 - '91.105.192.0/23'
 - '91.108.0.0/16'
-- '91.108.16.0/21'
-- '91.108.4.0/22'
-- '91.108.56.0/22'
-- '91.108.8.0/21'
 - '95.161.64.0/20'

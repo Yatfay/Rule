@@ -1,6 +1,6 @@
 # GlobalAI.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-22 | 共 292 条
-# 来源（合并去重，冲突裁决：后缀集优先，精确集同名项剔除）:
+# 更新: 2026-12-22 | 共 289 条
+# 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
 #   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/ai.yaml (289 条)
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.yaml (250 条)
 no_resolve: true
@@ -95,7 +95,6 @@ domain_suffix_set:
 - 'chat.com'
 - 'chatbotclaude.com'
 - 'chatgpt.com'
-- 'chatgpt.livekit.cloud'
 - 'chatgpt.site'
 - 'chutes.ai'
 - 'cici.com'
@@ -184,7 +183,6 @@ domain_suffix_set:
 - 'h2o.ai'
 - 'hf.co'
 - 'hf.space'
-- 'host.livekit.cloud'
 - 'huggingface.co'
 - 'identrust.com'
 - 'intercom.io'
@@ -275,7 +273,6 @@ domain_suffix_set:
 - 'themeforest.net'
 - 'trae.ai'
 - 'tripo3d.ai'
-- 'turn.livekit.cloud'
 - 'typesafe.ai'
 - 'undetectable.ai'
 - 'v0.app'
