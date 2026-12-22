@@ -3,6 +3,7 @@
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
 #   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/cncidr.yaml (7147 条)
 #   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt (5427 条)
+#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.yaml (5427 条)
 no_resolve: true
 ip_cidr_set:
 - '1.0.1.0/24'
