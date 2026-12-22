@@ -16,6 +16,7 @@ except ImportError:
 QH = "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/{}.yaml"
 BM = "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/{}/{}.list"
 MX = "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/{}.yaml"
+MXIP = "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/{}.yaml"
 LOY = "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/{}.txt"
 ACL = "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/{}.list"
 HAGEZI_NATIVE = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.{}.txt"
@@ -31,7 +32,8 @@ SOURCES = {
         (MX.format("cn"), "clash_payload"),
         (LOY.format("direct"), "clash_payload"),
     ],
-    "ChinaIPs.yaml": [(QH.format("cncidr"), "egern"), (LOY.format("cncidr"), "clash_payload")],
+    "ChinaIPs.yaml": [(QH.format("cncidr"), "egern"), (LOY.format("cncidr"), "clash_payload"),
+                       (MXIP.format("cn"), "clash_payload")],
     "LAN.yaml": [(QH.format("private"), "egern"), (LOY.format("lancidr"), "clash_payload")],
     "Advertising.yaml": [(QH.format("adrules"), "egern"),
                           (BM.format("Advertising", "Advertising"), "surge_list"),
@@ -69,6 +71,16 @@ SOURCES = {
     "HTTPDNS.yaml": [("https://github.com/VirgilClyne/GetSomeFries/raw/main/ruleset/HTTPDNS.Block.list", "surge_list"),
                      (QH.format("httpdns"), "egern")],
     "AppleUpdate.yaml": [("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/rule/apple_update.list", "surge_list")],
+}
+
+# 按集排除名单：输出文件 -> {集合类型: {条目}}，合并后、裁剪前精确剔除。
+# 上游塞入的错位条目在此清掉，避免污染分流语义；新增排除时注明理由。
+EXCLUDES = {
+    # blackmatrix7 GlobalMedia 自带 AI 关键词，Claude/Anthropic 应走 GlobalAI，
+    # 不应归媒体集（此前靠 Profile 规则顺序才未误分流）
+    "GlobalMedia.yaml": {"domain_keyword_set": {"claude", "anthropic"}},
+    # Direct 含 stripe 关键词会让 Stripe 域名直连，支付服务应走代理
+    "Direct.yaml": {"domain_keyword_set": {"stripe"}},
 }
 
 SETS = ["domain_set", "domain_suffix_set", "domain_keyword_set",
@@ -254,6 +266,14 @@ def main():
         if not ok_sources:
             errors.append(f"{fname}: 全部上游失败，跳过生成，保留旧版")
             continue
+        # 按集排除名单：精确到集合类型与条目剔除上游污染，计数打印并写文件头
+        excluded = 0
+        for set_name, entries in EXCLUDES.get(fname, {}).items():
+            hit = merged[set_name] & entries
+            merged[set_name] -= entries
+            excluded += len(hit)
+        if excluded:
+            print(f"{fname}: 按排除名单剔除 {excluded} 条")
         # 裁决与裁剪：后缀集优先；IP 段聚合、子域/精确项被父域后缀覆盖的冗余删除
         merged = prune(merged)
         total = sum(len(v) for v in merged.values())
@@ -261,6 +281,8 @@ def main():
                  f"# 更新: {today} | 共 {total} 条",
                  "# 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:"]
         lines += [f"#   - {c}" for c in contrib]
+        if excluded:
+            lines.append(f"# 按集排除名单剔除 {excluded} 条上游污染条目（见 build.py EXCLUDES）")
         if len(ok_sources) < len(sources):
             lines.append("# 注意: 部分上游本次拉取失败，本文件由其余来源兜底生成")
         # Advertising 单份完整输出（约 6MB）：由 GitHub Actions 构建提交，
