@@ -17,6 +17,7 @@ QH = "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/{}.
 BM = "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/{}/{}.list"
 MX = "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/{}.yaml"
 LOY = "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/{}.txt"
+ACL = "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/{}.list"
 HAGEZI_NATIVE = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.{}.txt"
 # HaGeZi Native Tracker：只保留 Apple 分集（设备/OS 内置遥测追踪）
 HAGEZI_NATIVE_SETS = ["apple"]
@@ -42,23 +43,32 @@ SOURCES = {
                      ("https://easylist-downloads.adblockplus.org/easyprivacy.txt", "abp_domain")] +
                     [(HAGEZI_NATIVE.format(n), "wildcard") for n in HAGEZI_NATIVE_SETS],
     "Apple.yaml": [(QH.format("apple"), "egern"), (BM.format("Apple", "Apple"), "surge_list")],
-    "AppleDirect.yaml": [(QH.format("apple-cn"), "egern")],
-    "Google.yaml": [(QH.format("google"), "egern")],
+    "AppleDirect.yaml": [(QH.format("apple-cn"), "egern"), (MX.format("apple-cn"), "clash_payload")],
+    "Google.yaml": [(QH.format("google"), "egern"), (BM.format("Google", "Google"), "surge_list"),
+                     (MX.format("google"), "clash_payload"), (ACL.format("Google"), "surge_list"),
+                     (LOY.format("google"), "clash_payload")],
     "Global.yaml": [(QH.format("proxy"), "egern"), (QH.format("gfw"), "egern"),
                      (MX.format("geolocation-!cn"), "clash_payload"),
                      (BM.format("Global", "Global"), "surge_list"),
                      (LOY.format("proxy"), "clash_payload"), (LOY.format("gfw"), "clash_payload")],
-    "GlobalMedia.yaml": [(BM.format("GlobalMedia", "GlobalMedia"), "surge_list")],
+    "GlobalMedia.yaml": [(BM.format("GlobalMedia", "GlobalMedia"), "surge_list"),
+                     (MX.format("category-media"), "clash_payload")],
     "GlobalAI.yaml": [(QH.format("ai"), "egern"), (MX.format("category-ai-!cn"), "clash_payload")],
     "Gemini.yaml": [(MX.format("google-gemini"), "clash_payload"),
                      (BM.format("Gemini", "Gemini"), "surge_list")],
     "Netflix.yaml": [(QH.format("netflix"), "egern"), (BM.format("Netflix", "Netflix"), "surge_list")],
-    "TikTok.yaml": [(QH.format("tiktok"), "egern")],
-    "Spotify.yaml": [(QH.format("spotify"), "egern")],
-    "YouTube.yaml": [(QH.format("youtube"), "egern")],
-    "Telegram.yaml": [(QH.format("telegram"), "egern")],
+    "TikTok.yaml": [(QH.format("tiktok"), "egern"), (BM.format("TikTok", "TikTok"), "surge_list"),
+                     (MX.format("tiktok"), "clash_payload"), (ACL.format("TikTok"), "surge_list")],
+    "Spotify.yaml": [(QH.format("spotify"), "egern"), (BM.format("Spotify", "Spotify"), "surge_list"),
+                      (MX.format("spotify"), "clash_payload"), (ACL.format("Spotify"), "surge_list")],
+    "YouTube.yaml": [(QH.format("youtube"), "egern"), (BM.format("YouTube", "YouTube"), "surge_list"),
+                      (MX.format("youtube"), "clash_payload"), (ACL.format("YouTube"), "surge_list")],
+    "Telegram.yaml": [(QH.format("telegram"), "egern"), (BM.format("Telegram", "Telegram"), "surge_list"),
+                       (MX.format("telegram"), "clash_payload"), (ACL.format("Telegram"), "surge_list"),
+                       (LOY.format("telegramcidr"), "clash_payload")],
     "Game.yaml": [(QH.format("games"), "egern"), (BM.format("Game", "Game"), "surge_list")],
-    "HTTPDNS.yaml": [("https://github.com/VirgilClyne/GetSomeFries/raw/main/ruleset/HTTPDNS.Block.list", "surge_list")],
+    "HTTPDNS.yaml": [("https://github.com/VirgilClyne/GetSomeFries/raw/main/ruleset/HTTPDNS.Block.list", "surge_list"),
+                     (QH.format("httpdns"), "egern")],
     "AppleUpdate.yaml": [("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/rule/apple_update.list", "surge_list")],
 }
 

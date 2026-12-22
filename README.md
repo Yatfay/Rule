@@ -21,15 +21,15 @@
 | `rules/LAN.yaml` | 局域网 | QuixoticHeart private、Loyalsoldier lancidr |
 | `rules/Advertising.yaml` | 广告拦截（单份完整文件，由 Actions 构建提交） | QuixoticHeart adrules、blackmatrix7 Advertising、Loyalsoldier reject |
 | `rules/Privacy.yaml` | 隐私/追踪拦截 | EasyPrivacy（仅纯域名规则）、HaGeZi Native Tracker（仅 Apple 分集，设备/OS 遥测）、blackmatrix7 Privacy |
-| `rules/Apple.yaml` / `AppleDirect.yaml` | Apple 服务 / Apple 国内直连 | QuixoticHeart apple/apple-cn、blackmatrix7 Apple |
-| `rules/Google.yaml` | Google | QuixoticHeart google |
+| `rules/Apple.yaml` / `AppleDirect.yaml` | Apple 服务 / Apple 国内直连 | QuixoticHeart apple/apple-cn、blackmatrix7 Apple、MetaCubeX apple-cn |
+| `rules/Google.yaml` | Google | QuixoticHeart google、blackmatrix7 Google、MetaCubeX google、ACL4SSR Google、Loyalsoldier google |
 | `rules/Global.yaml` | 境外通用 | QuixoticHeart proxy/gfw、MetaCubeX geolocation-!cn、blackmatrix7 Global、Loyalsoldier proxy/gfw |
-| `rules/GlobalMedia.yaml` | 境外媒体 | blackmatrix7 GlobalMedia |
+| `rules/GlobalMedia.yaml` | 境外媒体 | blackmatrix7 GlobalMedia、MetaCubeX category-media |
 | `rules/GlobalAI.yaml` / `Gemini.yaml` | AI 平台 / Gemini | QuixoticHeart ai、MetaCubeX category-ai-!cn / google-gemini、blackmatrix7 Gemini |
 | `rules/Netflix.yaml` | Netflix | QuixoticHeart netflix、blackmatrix7 Netflix |
-| `rules/TikTok.yaml` / `Spotify.yaml` / `YouTube.yaml` / `Telegram.yaml` | 各服务分流 | QuixoticHeart 对应集 |
+| `rules/TikTok.yaml` / `Spotify.yaml` / `YouTube.yaml` / `Telegram.yaml` | 各服务分流 | QuixoticHeart 对应集、blackmatrix7 对应集、MetaCubeX 对应集、ACL4SSR 对应集（Telegram 另加 Loyalsoldier telegramcidr） |
 | `rules/Game.yaml` | 游戏 | QuixoticHeart games、blackmatrix7 Game |
-| `rules/HTTPDNS.yaml` | HTTPDNS 拦截 | VirgilClyne/GetSomeFries |
+| `rules/HTTPDNS.yaml` | HTTPDNS 拦截 | VirgilClyne/GetSomeFries、QuixoticHeart httpdns |
 | `rules/AppleUpdate.yaml` | iOS 系统更新拦截 | fmz200/wool_scripts |
 
 各文件完整来源见文件头注释。
