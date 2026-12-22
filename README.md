@@ -49,6 +49,7 @@ rules:
 
 - 归一化（小写、去空白）后完全相同的条目只保留一条。
 - 已在 `domain_suffix_set` 的域名，`domain_set` 中同名精确项剔除（后缀匹配已覆盖）。
+- 语义等价裁剪：`ip_cidr_set` 用 `collapse_addresses` 聚合（被大段包含的小段折叠，覆盖范围不变）；后缀集删被父域覆盖的子域，精确集删被后缀父域覆盖项。匹配结果与裁剪前一致。
 - 上游只当数据读取，不运行其脚本；无法映射到 Egern 字段的条目类型（如 PROCESS-NAME）丢弃。
 
 `Privacy.yaml` 取舍：只收追踪专用源。OISD small、AdGuard DNS filter、Cats-Team/AdRules、Sukka reject 是广告/恶意软件/追踪大杂烩且与 `Advertising.yaml` 重叠 93%–100%（2026-12-22 实测）；1Hosts Lite 同为大杂烩且上游文件停在 2026-09-03；StevenBlack 为广告+恶意软件 hosts。纳入这些只会让两个集语义混杂。Sukka `reject_extra`（36 万条）与 AdGuard Tracking Protection 全集（含大量第一方子域）拦截面过宽、误杀风险大，亦不纳入。EasyPrivacy 带路径/域名限制的规则无法等价转成域名集，构建时跳过，只取 `||domain^` 纯域名规则并扣除 `@@` 例外。

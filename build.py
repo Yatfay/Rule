@@ -170,6 +170,44 @@ def parse(text, fmt):
                 out["ip_cidr_set"].add(cidr)
     return out
 
+def _parents(domain):
+    """domain 的所有父域（不含自身），如 a.b.com -> b.com, com。"""
+    parts = domain.split(".")
+    return [".".join(parts[i:]) for i in range(1, len(parts))]
+
+def prune(merged):
+    """语义等价裁剪：删已被覆盖的冗余条目，匹配结果不变。
+
+    - ip_cidr_set: collapse_addresses 聚合（v4/v6 分开），
+      被大段包含的小段与相邻可合并段折叠，覆盖范围完全一致。
+    - domain_suffix_set: 子域若父域也在集内则冗余（后缀匹配已覆盖子域）。
+    - domain_set: 精确域名若自身或任一父域在后缀集内则冗余。
+    """
+    nets = {4: [], 6: []}
+    other = set()
+    for v in merged["ip_cidr_set"]:
+        try:
+            net = ipaddress.ip_network(v, strict=False)
+            nets[net.version].append(net)
+        except ValueError:
+            other.add(v)  # 解析不了的原样保留，不静默丢弃
+    collapsed = set(other)
+    for version in (4, 6):
+        collapsed |= {str(n) for n in ipaddress.collapse_addresses(nets[version])}
+    merged["ip_cidr_set"] = collapsed
+
+    kept_suffix = set()
+    for d in sorted(merged["domain_suffix_set"], key=lambda x: x.count(".")):
+        if not any(p in kept_suffix for p in _parents(d)):
+            kept_suffix.add(d)
+    merged["domain_suffix_set"] = kept_suffix
+
+    merged["domain_set"] = {
+        d for d in merged["domain_set"]
+        if d not in kept_suffix and not any(p in kept_suffix for p in _parents(d))
+    }
+    return merged
+
 def old_total(path):
     """读旧文件头部标注的条数，无旧文件或解析不到返回 None。"""
     try:
@@ -212,12 +250,12 @@ def main():
         if not ok_sources:
             errors.append(f"{fname}: 全部上游失败，跳过生成，保留旧版")
             continue
-        # 裁决：已在 domain_suffix_set 的精确域名冗余，剔除 domain_set 中的同名项
-        merged["domain_set"] -= merged["domain_suffix_set"]
+        # 裁决与裁剪：后缀集优先；IP 段聚合、子域/精确项被父域后缀覆盖的冗余删除
+        merged = prune(merged)
         total = sum(len(v) for v in merged.values())
         lines = [f"# {fname} — Egern 原生规则集，由 Yatfay/rule 自动构建",
                  f"# 更新: {today} | 共 {total} 条",
-                 "# 来源（合并去重，冲突裁决：后缀集优先，精确集同名项剔除）:"]
+                 "# 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:"]
         lines += [f"#   - {c}" for c in contrib]
         if len(ok_sources) < len(sources):
             lines.append("# 注意: 部分上游本次拉取失败，本文件由其余来源兜底生成")
