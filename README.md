@@ -1,4 +1,4 @@
-# Yatfay/rule — Egern 综合上游规则集
+# Yatfay/Rule — Egern 综合上游规则集
 
 聚合多个上游规则源、合并去重，输出 Egern 原生格式规则集（`no_resolve` / `domain_set` / `domain_suffix_set` / `domain_keyword_set` / `ip_cidr_set` / `url_regex_set` / `user_agent_set`）。每个规则文件头部注释写清来源、抓取日期、条数与合并裁决。
 
@@ -16,7 +16,7 @@
 | `rules/China.yaml` | 国内域名（全量） | QuixoticHeart cn、MetaCubeX geosite cn |
 | `rules/ChinaIPs.yaml` | 国内 IP 段 | QuixoticHeart cncidr、Loyalsoldier cncidr |
 | `rules/LAN.yaml` | 局域网 | QuixoticHeart private、Loyalsoldier lancidr |
-| `rules/Advertising.yaml` | 广告拦截 | QuixoticHeart adrules、blackmatrix7 Advertising、Loyalsoldier reject |
+| `rules/Advertising.yaml` + `rules/Advertising2.yaml` | 广告拦截（文件过大拆两份，两份都需引用、挂同一 policy） | QuixoticHeart adrules、blackmatrix7 Advertising、Loyalsoldier reject |
 | `rules/Privacy.yaml` | 隐私/追踪拦截 | EasyPrivacy（仅纯域名规则）、HaGeZi Native Tracker（仅 Apple 分集，设备/OS 遥测）、blackmatrix7 Privacy |
 | `rules/Apple.yaml` / `AppleDirect.yaml` | Apple 服务 / Apple 国内直连 | QuixoticHeart apple/apple-cn、blackmatrix7 Apple |
 | `rules/Google.yaml` | Google | QuixoticHeart google |
@@ -36,7 +36,7 @@
 ```yaml
 rules:
   - rule_set:
-      match: https://raw.githubusercontent.com/Yatfay/rule/main/rules/Direct.yaml
+      match: https://raw.githubusercontent.com/Yatfay/Rule/main/rules/Direct.yaml
       policy: DIRECT
       update_interval: 86400
 ```
