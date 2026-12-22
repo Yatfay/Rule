@@ -168,24 +168,21 @@ def main():
         lines += [f"#   - {c}" for c in contrib]
         if len(ok_sources) < len(sources):
             lines.append("# 注意: 部分上游本次拉取失败，本文件由其余来源兜底生成")
-        # 单文件过大时拆分（GitHub 推送接口有请求体上限）：Advertising 拆两份，
-        # 引用时两份都挂同一 policy。拆分按各集合排序后对半分，保证确定性。
-        parts = 2 if fname == "Advertising.yaml" else 1
-        for part in range(parts):
-            out_name = fname if part == 0 else fname.replace(".yaml", "2.yaml")
-            plines = list(lines)
-            if parts > 1:
-                plines[0] = f"# {out_name} — Egern 原生规则集，由 Yatfay/Rule 自动构建（Advertising 第 {part+1}/{parts} 份，两份都需引用）"
-            plines.append("no_resolve: true")
-            for s in SETS:
-                vals = sorted(merged[s])
-                if parts > 1:
-                    half = (len(vals) + 1) // 2
-                    vals = vals[:half] if part == 0 else vals[half:]
-                if vals:
-                    plines.append(f"{s}:")
-                    plines += [f"- '{v.replace(chr(39), chr(39)*2)}'" for v in vals]
-            (outdir / out_name).write_text("\n".join(plines) + "\n", encoding="utf-8")
+        # Advertising 单份完整输出（约 6MB）：由 GitHub Actions 构建提交，
+        # 不经推送接口，无请求体上限问题。清理旧拆分文件 Advertising2.yaml，
+        # 使 Actions 的 git add 能一并提交其删除。
+        if fname == "Advertising.yaml":
+            stale = outdir / "Advertising2.yaml"
+            if stale.exists():
+                stale.unlink()
+        plines = list(lines)
+        plines.append("no_resolve: true")
+        for s in SETS:
+            vals = sorted(merged[s])
+            if vals:
+                plines.append(f"{s}:")
+                plines += [f"- '{v.replace(chr(39), chr(39)*2)}'" for v in vals]
+        (outdir / fname).write_text("\n".join(plines) + "\n", encoding="utf-8")
         print(f"{fname}: {total} 条")
     if failures:
         print("\n失败/兜底记录:")
