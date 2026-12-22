@@ -5,7 +5,7 @@
 依赖: PyYAML (pip install pyyaml)
 外部上游只当数据读取，不运行其任何脚本。
 """
-import argparse, datetime, re, sys, urllib.request
+import argparse, datetime, ipaddress, re, sys, urllib.request
 from pathlib import Path
 
 try:
@@ -80,6 +80,17 @@ def fetch(url):
             last = e
     raise last
 
+def as_cidr(v):
+    """v 是 CIDR 或裸 IP 时返回 ip_cidr_set 形式（裸 IP 补 /32 或 /128），否则 None。"""
+    try:
+        if "/" in v:
+            ipaddress.ip_network(v, strict=False)
+            return v.lower()
+        ip = ipaddress.ip_address(v)
+        return f"{v.lower()}/{32 if ip.version == 4 else 128}"
+    except ValueError:
+        return None
+
 def parse(text, fmt):
     out = {s: set() for s in SETS}
     if fmt == "egern":
@@ -98,7 +109,13 @@ def parse(text, fmt):
                 if t.strip().upper() in SURGE_MAP:
                     out[SURGE_MAP[t.strip().upper()]].add(val.strip().lower())
             elif v:
-                out["domain_set"].add(v.lower())
+                # Loyalsoldier cncidr/lancidr 等 txt 的 payload 是裸 CIDR 行，
+                # 无 TYPE 前缀，必须归 ip_cidr_set，放 domain_set 永远匹配不到
+                cidr = as_cidr(v)
+                if cidr:
+                    out["ip_cidr_set"].add(cidr)
+                else:
+                    out["domain_set"].add(v.lower())
     elif fmt == "surge_list":
         for line in text.splitlines():
             line = line.strip()
@@ -134,6 +151,13 @@ def parse(text, fmt):
             line = line.strip().lower()
             if line.startswith("*.") and re.fullmatch(r"\*\.[a-z0-9_-]+(\.[a-z0-9_-]+)+", line):
                 out["domain_suffix_set"].add(line[2:])
+    # 兜底清扫：任何来源误入域名集的 CIDR/裸 IP 一律挪到 ip_cidr_set
+    for s in ("domain_set", "domain_suffix_set"):
+        for v in list(out[s]):
+            cidr = as_cidr(v)
+            if cidr:
+                out[s].discard(v)
+                out["ip_cidr_set"].add(cidr)
     return out
 
 def main():
