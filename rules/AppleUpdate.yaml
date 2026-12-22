@@ -1,0 +1,16 @@
+# AppleUpdate.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
+# 更新: 2026-12-22 | 共 9 条
+# 来源（合并去重，冲突裁决：后缀集优先，精确集同名项剔除）:
+#   - https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/rule/apple_update.list (9 条)
+no_resolve: true
+domain_set:
+- 'appldnld.apple.com'
+- 'gdmf.apple.com'
+- 'mesu.apple.com'
+- 'ns.itunes.apple.com'
+- 'xp.apple.com'
+domain_suffix_set:
+- 'ads.internal.unity3d.com'
+- 'ads.prd.ie.internal.unity3d.com'
+- 'iadsdk.apple.com'
+- 'unityads.unity3d.com'

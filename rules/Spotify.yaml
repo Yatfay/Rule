@@ -1,0 +1,32 @@
+# Spotify.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
+# 更新: 2026-12-22 | 共 25 条
+# 来源（合并去重，冲突裁决：后缀集优先，精确集同名项剔除）:
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/spotify.yaml (25 条)
+no_resolve: true
+domain_set:
+- 'audio-ak-spotify-com.akamaized.net'
+- 'audio4-ak-spotify-com.akamaized.net'
+- 'cdn-spotify-experiments.conductrics.com'
+- 'heads-ak-spotify-com.akamaized.net'
+- 'heads4-ak-spotify-com.akamaized.net'
+- 'spotify.map.fastly.net'
+- 'spotify.map.fastlylb.net'
+domain_suffix_set:
+- 'byspotify.com'
+- 'lifeatspotify.com'
+- 'pscdn.co'
+- 'scdn.co'
+- 'spoti.fi'
+- 'spotify-everywhere.com'
+- 'spotify.com'
+- 'spotify.com.edgesuite.net'
+- 'spotify.design'
+- 'spotify.link'
+- 'spotifycdn.com'
+- 'spotifycdn.net'
+- 'spotifycharts.com'
+- 'spotifycodes.com'
+- 'spotifyforbrands.com'
+- 'spotifyforvendors.com'
+- 'spotifyjobs.com'
+- 'tospotify.com'
