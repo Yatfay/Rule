@@ -160,13 +160,31 @@ def parse(text, fmt):
                 out["ip_cidr_set"].add(cidr)
     return out
 
+def old_total(path):
+    """读旧文件头部标注的条数，无旧文件或解析不到返回 None。"""
+    try:
+        head = path.read_text(encoding="utf-8")[:2000]
+    except OSError:
+        return None
+    m = re.search(r"# 更新: .*?共 (\d+) 条", head)
+    return int(m.group(1)) if m else None
+
+def body_without_date(text):
+    """去掉文件头日期行后的正文，用于判断规则内容是否真有变化。"""
+    return "\n".join(l for l in text.splitlines()
+                     if not l.startswith("# 更新:"))
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="rules")
     args = ap.parse_args()
     outdir = Path(args.out); outdir.mkdir(parents=True, exist_ok=True)
     today = datetime.date.today().isoformat()
-    failures = []
+    # 报警阈值：单个上游拉取失败只警告（其余来源兜底）；
+    # 多个上游失败、整文件全部失败、条数暴跌则计入 errors，
+    # 构建照常写出成功部分，最后以非零码退出让 Actions job 失败报警。
+    warnings, errors = [], []
+    source_failures = 0
     for fname, sources in SOURCES.items():
         merged = {s: set() for s in SETS}
         ok_sources, contrib = [], []
@@ -174,14 +192,15 @@ def main():
             try:
                 parsed = parse(fetch(url), fmt)
             except Exception as e:
-                failures.append(f"{fname}: {url} 拉取失败 {e}")
+                source_failures += 1
+                warnings.append(f"{fname}: {url} 拉取失败 {e}")
                 continue
             n = sum(len(v) for v in parsed.values())
             for s in SETS:
                 merged[s] |= parsed[s]
             ok_sources.append(url); contrib.append(f"{url} ({n} 条)")
         if not ok_sources:
-            failures.append(f"{fname}: 全部上游失败，跳过生成")
+            errors.append(f"{fname}: 全部上游失败，跳过生成，保留旧版")
             continue
         # 裁决：已在 domain_suffix_set 的精确域名冗余，剔除 domain_set 中的同名项
         merged["domain_set"] -= merged["domain_suffix_set"]
@@ -199,6 +218,14 @@ def main():
             stale = outdir / "Advertising2.yaml"
             if stale.exists():
                 stale.unlink()
+        # 条数异常检测：与旧版头部条数对比，跌幅超 30% 视为上游事故
+        # （截断/格式变化/空响应），保留旧版不覆盖，并计入报警。
+        target = outdir / fname
+        prev = old_total(target)
+        if prev and total < prev * 0.7:
+            errors.append(f"{fname}: 条数暴跌 {prev} -> {total}（跌幅超 30%），保留旧版")
+            print(f"{fname}: 条数暴跌 {prev} -> {total}，保留旧版")
+            continue
         plines = list(lines)
         plines.append("no_resolve: true")
         for s in SETS:
@@ -206,11 +233,24 @@ def main():
             if vals:
                 plines.append(f"{s}:")
                 plines += [f"- '{v.replace(chr(39), chr(39)*2)}'" for v in vals]
-        (outdir / fname).write_text("\n".join(plines) + "\n", encoding="utf-8")
+        content = "\n".join(plines) + "\n"
+        # 正文（去掉日期行）没变就不写文件：文件头日期表示最后实际变更日，
+        # 避免规则无变化时每日全量提交、仓库体积膨胀。
+        if target.exists() and body_without_date(target.read_text(encoding="utf-8")) == body_without_date(content):
+            print(f"{fname}: {total} 条（无变化，保留旧文件）")
+            continue
+        target.write_text(content, encoding="utf-8")
         print(f"{fname}: {total} 条")
-    if failures:
-        print("\n失败/兜底记录:")
-        for f in failures: print(" -", f)
+    if source_failures >= 2:
+        errors.append(f"本次共 {source_failures} 个上游拉取失败（多源失败报警阈值）")
+    if warnings:
+        print("\n警告（单源失败，已兜底）:")
+        for f in warnings: print(" -", f)
+    if errors:
+        print("\n错误（构建报警）:")
+        for f in errors: print(" -", f)
+        return 1
+    return 0
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

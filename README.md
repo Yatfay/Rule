@@ -1,12 +1,15 @@
 # Yatfay/Rule — Egern 综合上游规则集
 
+![Build rules](https://github.com/Yatfay/Rule/actions/workflows/build.yml/badge.svg)
+
 聚合多个上游规则源、合并去重，输出 Egern 原生格式规则集（`no_resolve` / `domain_set` / `domain_suffix_set` / `domain_keyword_set` / `ip_cidr_set` / `url_regex_set` / `user_agent_set`）。每个规则文件头部注释写清来源、抓取日期、条数与合并裁决。
 
 ## 更新方式
 
-- GitHub Actions 每日 08:17（北京时间）自动运行 `build.py` 重新构建并提交。
+- GitHub Actions 每日 08:00（北京时间）自动运行 `build.py` 重新构建并提交。
 - 本地手动：`pip install pyyaml && python3 build.py --out rules`
-- 某个上游拉取失败时用其余来源兜底生成，并在文件头注明；全部失败则跳过该文件、保留旧版。
+- 某个上游拉取失败时用其余来源兜底生成，并在文件头注明；全部失败则跳过该文件、保留旧版。单个上游失败只警告；多个上游失败、整文件全部失败或条数较旧版跌幅超 30%（保留旧版不覆盖）时，成功部分照常提交，随后构建标记失败报警。
+- 文件头日期为最后实际变更日：规则正文无变化时不重写文件、不产生提交。
 
 ## 规则集一览
 
@@ -38,7 +41,6 @@ rules:
   - rule_set:
       match: https://raw.githubusercontent.com/Yatfay/Rule/main/rules/Direct.yaml
       policy: DIRECT
-      update_interval: 86400
 ```
 
 把 `Direct.yaml` 换成上表任一文件、`policy` 换成自己的策略组即可。DNS 转发（`dns.forward` 的 `proxy_rule_set`）同样可引用域名类规则集。
