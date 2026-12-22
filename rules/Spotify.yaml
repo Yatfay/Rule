@@ -1,23 +1,31 @@
 # Spotify.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-22 | 共 25 条
+# 更新: 2026-12-22 | 共 38 条
 # 来源（合并去重，冲突裁决：后缀集优先，精确集同名项剔除）:
 #   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/spotify.yaml (25 条)
+#   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Spotify/Spotify.list (30 条)
+#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.yaml (28 条)
+#   - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Spotify.list (8 条)
 no_resolve: true
 domain_set:
-- 'audio-ak-spotify-com.akamaized.net'
+- 'adeventtracker.spotify.com'
+- 'adstudio-assets.scdn.co'
 - 'audio4-ak-spotify-com.akamaized.net'
+- 'bloodhound.spotify.com'
 - 'cdn-spotify-experiments.conductrics.com'
 - 'heads-ak-spotify-com.akamaized.net'
-- 'heads4-ak-spotify-com.akamaized.net'
 - 'spotify.map.fastly.net'
 - 'spotify.map.fastlylb.net'
 domain_suffix_set:
+- 'audio-ak-spotify-com.akamaized.net'
 - 'byspotify.com'
+- 'heads4-ak-spotify-com.akamaized.net'
 - 'lifeatspotify.com'
 - 'pscdn.co'
 - 'scdn.co'
 - 'spoti.fi'
+- 'spotify-com.akamaized.net'
 - 'spotify-everywhere.com'
+- 'spotify.app.link'
 - 'spotify.com'
 - 'spotify.com.edgesuite.net'
 - 'spotify.design'
@@ -29,4 +37,15 @@ domain_suffix_set:
 - 'spotifyforbrands.com'
 - 'spotifyforvendors.com'
 - 'spotifyjobs.com'
+- 'spotifynewsroom.jp'
+- 'spotilocal.com'
 - 'tospotify.com'
+domain_keyword_set:
+- '-spotify-'
+- 'spotify'
+- 'spotify.com'
+ip_cidr_set:
+- '104.154.127.126/32'
+- '35.186.224.47/32'
+user_agent_set:
+- 'spotify*'

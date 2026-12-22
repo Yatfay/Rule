@@ -1,14 +1,22 @@
 # YouTube.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-22 | 共 178 条
+# 更新: 2026-12-22 | 共 194 条
 # 来源（合并去重，冲突裁决：后缀集优先，精确集同名项剔除）:
 #   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/youtube.yaml (178 条)
+#   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/YouTube/YouTube.list (190 条)
+#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.yaml (179 条)
+#   - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/YouTube.list (14 条)
 no_resolve: true
 domain_set:
+- 'yt3.ggpht.com'
 - 'yt3.googleusercontent.com'
 domain_suffix_set:
+- 'ads.youtube.com'
 - 'ggpht.cn'
 - 'ggpht.com'
 - 'googlevideo.com'
+- 'gvt1.com'
+- 'gvt2.com'
+- 'video.google.com'
 - 'wide-youtube.l.google.com'
 - 'withyoutube.com'
 - 'youtu.be'
@@ -183,3 +191,17 @@ domain_suffix_set:
 - 'youtubemobilesupport.com'
 - 'yt.be'
 - 'ytimg.com'
+domain_keyword_set:
+- 'youtube'
+ip_cidr_set:
+- '172.110.32.0/21'
+- '216.73.80.0/20'
+- '2620:120:e000::/40'
+user_agent_set:
+- '*com.google.ios.youtubemusic*'
+- '*youtube*'
+- '*youtubemusic*'
+- 'com.google.ios.youtube*'
+- 'com.google.ios.youtubemusic*'
+- 'youtube*'
+- 'youtubemusic*'

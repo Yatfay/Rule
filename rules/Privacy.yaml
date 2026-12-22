@@ -1,8 +1,8 @@
 # Privacy.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-22 | 共 44774 条
+# 更新: 2026-12-22 | 共 44776 条
 # 来源（合并去重，冲突裁决：后缀集优先，精确集同名项剔除）:
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Privacy/Privacy.list (20 条)
-#   - https://easylist-downloads.adblockplus.org/easyprivacy.txt (44670 条)
+#   - https://easylist-downloads.adblockplus.org/easyprivacy.txt (44672 条)
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple.txt (97 条)
 no_resolve: true
 domain_suffix_set:
@@ -5892,6 +5892,7 @@ domain_suffix_set:
 - 'analytics.turk.pro'
 - 'analytics.turnertv.com'
 - 'analytics.tver.jp'
+- 'analytics.twitter.com'
 - 'analytics.ubs.com'
 - 'analytics.uhhospitals.org'
 - 'analytics.underarmour.com'
@@ -24417,6 +24418,7 @@ domain_suffix_set:
 - 'metrics.trendmicro.co.jp'
 - 'metrics.trendmicro.com'
 - 'metrics.trendyol.com'
+- 'metrics.tresorit.com'
 - 'metrics.trovix.com'
 - 'metrics.trucker.com'
 - 'metrics.tryg.dk'

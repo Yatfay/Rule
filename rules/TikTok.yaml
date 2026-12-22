@@ -1,25 +1,42 @@
 # TikTok.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-22 | 共 121 条
+# 更新: 2026-12-22 | 共 143 条
 # 来源（合并去重，冲突裁决：后缀集优先，精确集同名项剔除）:
 #   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/tiktok.yaml (121 条)
+#   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/TikTok/TikTok.list (35 条)
+#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.yaml (40 条)
+#   - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TikTok.list (10 条)
 no_resolve: true
 domain_set:
+- 'lf16-effectcdn.byteeffecttos-g.com'
+- 'lf16-pkgcdn.pitaya-clientai.com'
 - 'p16-tiktok-dm-sticker-sign-sg.ibyteimg.com'
 - 'roovza-launches.appsflyersdk.com'
 - 'roovza.inapps.appsflyersdk.com'
 - 'roovza.launches.appsflyersdk.com'
 - 'roovza.skadsdk.appsflyersdk.com'
+- 'trae-api-sg.mchost.guru'
 domain_suffix_set:
 - 'abtest-sg-tiktok.byteoversea.com'
 - 'abtest-va-tiktok.byteoversea.com'
+- 'analytics.tiktok.com'
 - 'bytedapm.com'
+- 'bytegecko-i18n.com'
 - 'byteglb.com'
+- 'byteintlapi.com'
+- 'byteoversea.com'
+- 'capcut.com'
+- 'capcutapi.com'
+- 'capcutapi.us'
+- 'capcutstatic.com'
 - 'dm-maliva16.byteoversea.com'
 - 'dm.bytedance.com'
 - 'gts.byteoversea.net'
 - 'ibytedtos.com'
+- 'ibyteimg.com'
+- 'ipstatp.com'
 - 'isnssdk.com'
 - 'lf1-ttcdn-tos.pstatp.com'
+- 'marscode.com'
 - 'mon-va.byteoversea.com'
 - 'mon.byteoversea.com'
 - 'muscdn.com'
@@ -61,7 +78,9 @@ domain_suffix_set:
 - 'sf16-ttcdn-tos.ipstatp.com'
 - 'sf6-ttcdn-tos.pstatp.com'
 - 'sgali3.l.byteoversea.net'
+- 'sgpstatp.com'
 - 'sgsnssdk.com'
+- 'snssdk.com'
 - 'tik-tokapi.com'
 - 'tiktok-lb-alisg.byteoversea.net'
 - 'tiktok-lb-maliva.byteoversea.net'
@@ -114,6 +133,7 @@ domain_suffix_set:
 - 'tiktokw.eu'
 - 'tiktokw.us'
 - 'tlivecdn.com'
+- 'trae.ai'
 - 'ttapis.com'
 - 'ttcdn-us.com'
 - 'ttdns2.com'
@@ -122,7 +142,14 @@ domain_suffix_set:
 - 'ttlivecdn.com.c.worldfcdn.com'
 - 'ttoversea.net'
 - 'ttoverseaus.net'
+- 'ttwebview.com'
 - 'ttwstatic.com'
 - 'v16-tiktokcdn-com.akamaized.net'
 - 'verification-va.byteoversea.com'
 - 'xlog-va.byteoversea.com'
+domain_keyword_set:
+- 'musical.ly'
+- 'tiktok'
+- 'tiktokcdn'
+user_agent_set:
+- 'tiktok*'
