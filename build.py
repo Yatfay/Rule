@@ -31,7 +31,6 @@ SOURCES = {
         (MX.format("cn"), "clash_payload"),
         (LOY.format("direct"), "clash_payload"),
     ],
-    "China.yaml": [(QH.format("cn"), "egern"), (MX.format("cn"), "clash_payload")],
     "ChinaIPs.yaml": [(QH.format("cncidr"), "egern"), (LOY.format("cncidr"), "clash_payload")],
     "LAN.yaml": [(QH.format("private"), "egern"), (LOY.format("lancidr"), "clash_payload")],
     "Advertising.yaml": [(QH.format("adrules"), "egern"),
@@ -227,6 +226,11 @@ def main():
     ap.add_argument("--out", default="rules")
     args = ap.parse_args()
     outdir = Path(args.out); outdir.mkdir(parents=True, exist_ok=True)
+    # China.yaml 已删除（内容 100% 被 Direct.yaml 覆盖）：清理残留文件，
+    # 使 Actions 的 git add 能一并提交其删除，避免旧文件继续留在仓库。
+    stale_china = outdir / "China.yaml"
+    if stale_china.exists():
+        stale_china.unlink()
     today = datetime.date.today().isoformat()
     # 报警阈值：单个上游拉取失败只警告（其余来源兜底）；
     # 多个上游失败、整文件全部失败、条数暴跌则计入 errors，

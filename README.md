@@ -16,7 +16,6 @@
 | 文件 | 用途 | 主要来源 |
 |---|---|---|
 | `rules/Direct.yaml` | 国内全量域名（综合多源） | QuixoticHeart cn、blackmatrix7 ChinaMaxNoIP、MetaCubeX geosite cn、Loyalsoldier direct |
-| `rules/China.yaml` | 国内域名（全量） | QuixoticHeart cn、MetaCubeX geosite cn |
 | `rules/ChinaIPs.yaml` | 国内 IP 段 | QuixoticHeart cncidr、Loyalsoldier cncidr |
 | `rules/LAN.yaml` | 局域网 | QuixoticHeart private、Loyalsoldier lancidr |
 | `rules/Advertising.yaml` | 广告拦截（单份完整文件，由 Actions 构建提交） | QuixoticHeart adrules、blackmatrix7 Advertising、Loyalsoldier reject |
