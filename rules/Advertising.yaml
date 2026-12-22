@@ -1,12 +1,11 @@
 # Advertising.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-22 | 共 244701 条
+# 更新: 2026-12-22 | 共 244700 条
 # 来源（合并去重，冲突裁决：后缀集优先，精确集同名项剔除）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/adrules.yaml (229956 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/adrules.yaml (229955 条)
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising.list (781 条)
 #   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt (217549 条)
 no_resolve: true
 domain_set:
-- '180.76.76.200'
 - 'ad-channel.diwodiwo.xyz'
 - 'ad-display.diwodiwo.xyz'
 - 'ad.ozone.ru'
