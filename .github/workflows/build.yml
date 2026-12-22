@@ -5,16 +5,25 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: build-rules
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pyyaml
-      - run: python3 build.py --out rules
+      - run: pip install pyyaml==6.0.2
+      - name: Build
+        id: build
+        run: |
+          set +e
+          python3 build.py --out rules
+          echo "exit_code=$?" >> "$GITHUB_OUTPUT"
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
@@ -22,3 +31,8 @@ jobs:
           git add rules
           git diff --cached --quiet || git commit -m "chore: daily rules rebuild $(date +%F)"
           git push
+      - name: Fail if build reported errors
+        if: steps.build.outputs.exit_code != '0'
+        run: |
+          echo "build.py 报告多源失败/整文件失败/条数暴跌，成功部分已提交，本次构建标记失败报警"
+          exit 1
