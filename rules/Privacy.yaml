@@ -1,8 +1,8 @@
 # Privacy.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-22 | 共 44608 条
+# 更新: 2026-12-23 | 共 44607 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Privacy/Privacy.list (20 条)
-#   - https://easylist-downloads.adblockplus.org/easyprivacy.txt (44672 条)
+#   - https://easylist-downloads.adblockplus.org/easyprivacy.txt (44671 条)
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple.txt (97 条)
 no_resolve: true
 domain_suffix_set:
@@ -28136,7 +28136,6 @@ domain_suffix_set:
 - 'referafriend.box.com'
 - 'referer.org'
 - 'referforex.com'
-- 'refericon.pl'
 - 'referral-ca.mixtiles.com'
 - 'referral.50fin.in'
 - 'referral.avena.io'

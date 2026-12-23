@@ -1,10 +1,10 @@
 # Direct.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-22 | 共 112695 条
+# 更新: 2026-12-23 | 共 112698 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/cn.yaml (106077 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/cn.yaml (106032 条)
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMaxNoIP/ChinaMaxNoIP.list (121 条)
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.yaml (110177 条)
-#   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt (108202 条)
+#   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt (108156 条)
 # 按集排除名单剔除 1 条上游污染条目（见 build.py EXCLUDES）
 no_resolve: true
 domain_set:
@@ -5543,7 +5543,6 @@ domain_suffix_set:
 - '51yes.com'
 - '51yey.com'
 - '51yhdai.com'
-- '51yhzp.com'
 - '51yidun.com'
 - '51yilu.com'
 - '51yip.com'
@@ -10989,6 +10988,7 @@ domain_suffix_set:
 - 'aixuejun.com'
 - 'aixuekku.com'
 - 'aixuetang.com'
+- 'aixuex8.com'
 - 'aixuexi.com'
 - 'aixyy.com'
 - 'aixzu.com'
@@ -32461,6 +32461,7 @@ domain_suffix_set:
 - 'ens4.com'
 - 'enshide.com'
 - 'enshijob.com'
+- 'enshiparking.com'
 - 'ensignworld.com'
 - 'enstylement.com'
 - 'ent001.com'
@@ -45231,6 +45232,7 @@ domain_suffix_set:
 - 'hfhuamei.com'
 - 'hfi-health.com'
 - 'hfish.net'
+- 'hfjiyuan.com'
 - 'hfjnxh.com'
 - 'hfjscn.com'
 - 'hfjsj.com'
@@ -60221,6 +60223,7 @@ domain_suffix_set:
 - 'lattecake.com'
 - 'lattefinance.com'
 - 'lattice.vip'
+- 'lattoflex-cn.com'
 - 'laungee.com'
 - 'laupqc.com'
 - 'laurelfilms.com'
@@ -63695,7 +63698,6 @@ domain_suffix_set:
 - 'lylme.com'
 - 'lylxjxc.com'
 - 'lymarathon.com'
-- 'lymxj.com'
 - 'lymy1684.com'
 - 'lyngrhec.sbs'
 - 'lynjoy.com'
@@ -64933,6 +64935,7 @@ domain_suffix_set:
 - 'mczhihui.com'
 - 'mczsok.com'
 - 'mczwlt.net'
+- 'mczytech.com'
 - 'mczyz.com'
 - 'mczz.net'
 - 'md5ma.com'
