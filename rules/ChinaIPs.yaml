@@ -1,9 +1,9 @@
 # ChinaIPs.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-23 | 共 8449 条
+# 更新: 2026-12-24 | 共 8449 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/cncidr.yaml (7156 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/cncidr.yaml (7154 条)
 #   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt (5427 条)
-#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.yaml (5427 条)
+#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.yaml (5404 条)
 no_resolve: true
 ip_cidr_set:
 - '1.0.1.0/24'
@@ -6126,7 +6126,7 @@ ip_cidr_set:
 - '2400:73e0::/32'
 - '2400:75aa::/32'
 - '2400:79c0:1600::/48'
-- '2400:79c0:1604::/48'
+- '2400:79c0:1604::/47'
 - '2400:7fc0:220::/44'
 - '2400:7fc0:240::/44'
 - '2400:7fc0:2a0::/44'
@@ -7102,6 +7102,7 @@ ip_cidr_set:
 - '2408:8a01::/36'
 - '2408:8a02:b110::/44'
 - '2408:8a02:b120::/44'
+- '2408:8a03:ef00::/40'
 - '2408:8a04:8000::/36'
 - '2408:8a04:e000::/40'
 - '2408:8a05:6000::/35'
@@ -7934,7 +7935,6 @@ ip_cidr_set:
 - '43.96.98.0/23'
 - '43.97.0.0/16'
 - '43.98.0.0/15'
-- '44.29.0.0/24'
 - '44.30.120.0/24'
 - '44.30.131.0/24'
 - '44.30.149.0/24'

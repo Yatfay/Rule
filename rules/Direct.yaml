@@ -1,7 +1,7 @@
 # Direct.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-23 | 共 112698 条
+# 更新: 2026-12-24 | 共 112698 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/cn.yaml (106032 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/cn.yaml (106043 条)
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMaxNoIP/ChinaMaxNoIP.list (121 条)
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.yaml (110177 条)
 #   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt (108156 条)

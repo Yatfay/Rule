@@ -1,8 +1,8 @@
 # Privacy.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-23 | 共 44607 条
+# 更新: 2026-12-24 | 共 44610 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Privacy/Privacy.list (20 条)
-#   - https://easylist-downloads.adblockplus.org/easyprivacy.txt (44671 条)
+#   - https://easylist-downloads.adblockplus.org/easyprivacy.txt (44674 条)
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple.txt (97 条)
 no_resolve: true
 domain_suffix_set:
@@ -5553,6 +5553,7 @@ domain_suffix_set:
 - 'analytics.fnni.com'
 - 'analytics.footballdb.com'
 - 'analytics.foresee.com'
+- 'analytics.formassembly.com'
 - 'analytics.formstack.com'
 - 'analytics.freemake.com'
 - 'analytics.freespee.com'
@@ -9452,6 +9453,7 @@ domain_suffix_set:
 - 'collect.cap.ch'
 - 'collect.chaordicsystems.com'
 - 'collect.cloudsponge.com'
+- 'collect.daangn.com'
 - 'collect.deel.com'
 - 'collect.elvia.ch'
 - 'collect.ezidox.com'
@@ -20548,6 +20550,7 @@ domain_suffix_set:
 - 'logmatic.io'
 - 'lognormal.net'
 - 'logql.yahoo.co.jp'
+- 'logr-in.com'
 - 'logr-ingest.com'
 - 'logrocket.com'
 - 'logrocket.io'
