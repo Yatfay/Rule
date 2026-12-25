@@ -1,8 +1,8 @@
 # Privacy.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-24 | 共 44610 条
+# 更新: 2026-12-25 | 共 44614 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Privacy/Privacy.list (20 条)
-#   - https://easylist-downloads.adblockplus.org/easyprivacy.txt (44674 条)
+#   - https://easylist-downloads.adblockplus.org/easyprivacy.txt (44678 条)
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple.txt (97 条)
 no_resolve: true
 domain_suffix_set:
@@ -20496,6 +20496,8 @@ domain_suffix_set:
 - 'log.rhythmtowers.com'
 - 'log.rutube.ru'
 - 'log.seekda.com'
+- 'log.shortbread.analytics.console.aws.a2z.com'
+- 'log.shortbread.console.api.aws'
 - 'log.sina.cn'
 - 'log.snapdeal.com'
 - 'log.strawpoll.com'
@@ -38307,6 +38309,8 @@ domain_suffix_set:
 - 'toolboxadobe.inter-ikea.com'
 - 'tools.ricoh.co.uk'
 - 'tools.ricoh.de'
+- 'tools.shortbread.analytics.console.aws.a2z.com'
+- 'tools.shortbread.panorama.console.api.aws'
 - 'toonboom.actonservice.com'
 - 'toonboomanimation.actonservice.com'
 - 'top-bloggers.com'

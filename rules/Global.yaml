@@ -1,11 +1,11 @@
 # Global.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-22 | 共 27252 条
+# 更新: 2026-12-25 | 共 27257 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
 #   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/proxy.yaml (26819 条)
 #   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/gfw.yaml (4550 条)
-#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml (26855 条)
+#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml (26928 条)
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Global/Global.list (201 条)
-#   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt (26902 条)
+#   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt (26907 条)
 #   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/gfw.txt (4493 条)
 no_resolve: true
 domain_set:
@@ -3765,6 +3765,7 @@ domain_suffix_set:
 - 'binance.vision'
 - 'binanceapi.com'
 - 'binancecnt.com'
+- 'binancefuture.com'
 - 'binanceru.net'
 - 'binancezh.be'
 - 'binancezh.biz'
@@ -6774,6 +6775,7 @@ domain_suffix_set:
 - 'delltechnologies.com'
 - 'delltechnologiescapital.com'
 - 'delltechnologiesworld.com'
+- 'delta-dubbing.online'
 - 'deltacredit.ru'
 - 'delvenetworks.com'
 - 'demandware.com'
@@ -19947,6 +19949,7 @@ domain_suffix_set:
 - 'redditspace.com'
 - 'redditstatic.com'
 - 'redditstatus.com'
+- 'reddituploads.com'
 - 'redfaptube.com'
 - 'redgifs.com'
 - 'redhat.com'
@@ -24069,6 +24072,7 @@ domain_suffix_set:
 - 'veporn.com'
 - 'vepornhd.club'
 - 'veporno.net'
+- 'vercel-analytics.com'
 - 'vercel-dns.com'
 - 'vercel-insights.com'
 - 'vercel-status.com'
@@ -24078,6 +24082,7 @@ domain_suffix_set:
 - 'vercel.com'
 - 'vercel.dev'
 - 'vercel.events'
+- 'vercel.link'
 - 'vercel.live'
 - 'vercel.pub'
 - 'vercel.sh'
