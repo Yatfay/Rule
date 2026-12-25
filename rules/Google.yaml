@@ -1,9 +1,9 @@
 # Google.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-25 | 共 3940 条
+# 更新: 2026-12-25 | 共 3941 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/google.yaml (3899 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/google.yaml (3900 条)
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Google/Google.list (698 条)
-#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml (968 条)
+#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml (969 条)
 #   - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list (25 条)
 #   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt (112 条)
 no_resolve: true
@@ -31,6 +31,7 @@ domain_suffix_set:
 - 'adwords-community.com'
 - 'adwords.com'
 - 'adwordsexpress.com'
+- 'ai.dev'
 - 'ai.studio'
 - 'amp.dev'
 - 'ampproject.com'

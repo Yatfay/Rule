@@ -1,17 +1,21 @@
 # GlobalAI.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-22 | 共 289 条
+# 更新: 2026-12-25 | 共 292 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/ai.yaml (289 条)
-#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.yaml (250 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/ai.yaml (292 条)
+#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.yaml (253 条)
 no_resolve: true
 domain_set:
-- 'ai.google.dev'
 - 'aicode.clients.google.com'
 - 'aicode.clients6.google.com'
+- 'aicode.googleapis.com'
+- 'aida.googleapis.com'
+- 'aisandbox-pa.googleapis.com'
 - 'alkalicore-pa.clients.google.com'
 - 'alkalicore-pa.clients6.google.com'
 - 'alkalimakersuite-pa.clients.google.com'
 - 'alkalimakersuite-pa.clients6.google.com'
+- 'alkalimakersuiteapplets.pa.clients.google.com'
+- 'alkalimakersuiteapplets.pa.clients6.google.com'
 - 'anthropic-com.ghost.io'
 - 'anthropic.com.cdn.cloudflare.net'
 - 'antigravity-pa.googleapis.com'
@@ -44,6 +48,7 @@ domain_set:
 - 'guzzoni.apple.com'
 - 'http-intake.logs.us5.datadoghq.com'
 - 'imagine.meta.com'
+- 'labstailwind.pa.googleapis.com'
 - 'notebooklm-pa.googleapis.com'
 - 'notebooklm.googleapis.com'
 - 'o1158394.ingest.us.sentry.io'
@@ -60,6 +65,7 @@ domain_set:
 - 'pplx-res.cloudinary.com'
 - 'production-copilot-host-westus.webpubsub.azure.com'
 - 'production-openaicom-storage.azureedge.net'
+- 'robinfrontend-pa.googleapis.com'
 - 'servd-anthropic-website.b-cdn.net'
 - 'sydney.bing.com'
 - 'webchannel-alkalimakersuite-pa.clients.google.com'
@@ -69,12 +75,11 @@ domain_suffix_set:
 - 'agentclientprotocol.com'
 - 'ai.azure.com'
 - 'ai.com'
+- 'ai.dev'
+- 'ai.google.dev'
 - 'ai.meta.com'
 - 'ai.studio'
-- 'aicode.googleapis.com'
-- 'aida.googleapis.com'
 - 'aidemos.meta.com'
-- 'aisandbox-pa.googleapis.com'
 - 'aistudio.google.com'
 - 'ant.dev'
 - 'anthropic.com'
@@ -196,7 +201,6 @@ domain_suffix_set:
 - 'kling.ai'
 - 'labs.google'
 - 'labs.google.com'
-- 'labstailwind.pa.googleapis.com'
 - 'langchain.com'
 - 'livekit.cloud'
 - 'liveperson.net'
@@ -257,7 +261,6 @@ domain_suffix_set:
 - 'qwen.ai'
 - 'qwen.com'
 - 'qwenlm.ai'
-- 'robinfrontend-pa.googleapis.com'
 - 'searchgpt.com'
 - 'sider.ai'
 - 'smoot.apple.com'

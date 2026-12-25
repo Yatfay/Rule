@@ -1,7 +1,7 @@
 # Advertising.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-25 | 共 243778 条
+# 更新: 2026-12-25 | 共 243787 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/adrules.yaml (230334 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/adrules.yaml (230699 条)
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising.list (781 条)
 #   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt (218302 条)
 no_resolve: true
@@ -31461,6 +31461,7 @@ domain_suffix_set:
 - 'byelawananke.cfd'
 - 'byemanrapinic.qpon'
 - 'byemyjhxatgbx.site'
+- 'byestar.com'
 - 'byethost41.net'
 - 'byeuys.shop'
 - 'byevkj.com'
@@ -41136,6 +41137,7 @@ domain_suffix_set:
 - 'coxsnlangrddj.online'
 - 'coxssmaugtfgmt.com'
 - 'coxswain.net.mydays.de'
+- 'coybkobhdlozt.site'
 - 'coydogmurph.com'
 - 'coyedcalycleido.cfd'
 - 'coyizl.embracon.com.br'
@@ -58044,6 +58046,7 @@ domain_suffix_set:
 - 'dunesrancorssinhs.cyou'
 - 'dungolastalk.com'
 - 'dunhilltraveldeals.com'
+- 'dunitickillers.cfd'
 - 'dunkmaterialssurveyed.com'
 - 'dunlincaban.com'
 - 'dunneaugendskartel.cyou'
@@ -69836,6 +69839,7 @@ domain_suffix_set:
 - 'fpeakcdtvouyk.site'
 - 'fpgedsewst.com'
 - 'fpghll.rossmann.hu'
+- 'fpgiluqlshtrv.site'
 - 'fpgxyjv3h.com'
 - 'fphach.conch.co.kr'
 - 'fphcq.fullwellfertility.com'
@@ -113969,6 +113973,7 @@ domain_suffix_set:
 - 'lubpscbqamwmr.site'
 - 'lubtnjxw.com'
 - 'lubuuqpanfqnk.site'
+- 'lucarneindazin.click'
 - 'lucas.tduidui.com'
 - 'lucatee.com'
 - 'lucchesestore.online'
@@ -145375,6 +145380,7 @@ domain_suffix_set:
 - 'prieflatmanpurlin.cfd'
 - 'prieglaiket.click'
 - 'priel.co.kr'
+- 'prierbloopagalena.cyou'
 - 'priestsuede.click'
 - 'priggedemim.com'
 - 'prilosec.1.p2l.info'
@@ -169315,6 +169321,7 @@ domain_suffix_set:
 - 'sheep.pixair-survey.com'
 - 'sheep.tomfyfe.com'
 - 'sheep.vaxstandby.com'
+- 'sheepheath.me'
 - 'sheepplant.com'
 - 'sheeptulip.com'
 - 'sheeroop.com'
@@ -179266,6 +179273,7 @@ domain_suffix_set:
 - 'srd.simba.taobao.com'
 - 'srdupf.wortimmo.lu'
 - 'srdv.reclamaciondevuelos.com'
+- 'srdvhznbuyflk.space'
 - 'sre9s.solarmatched.co.uk'
 - 'srebo.i-ccessories.com'
 - 'srefsn.brandenburger-jobanzeiger.de'
@@ -235216,6 +235224,7 @@ domain_suffix_set:
 - 'xdsp.snadx.com'
 - 'xdspoexdjeaab.site'
 - 'xdsyjbhvukdgo.site'
+- 'xdtdmtcymplis.site'
 - 'xdtraffic.com'
 - 'xdtxgrdtfzw.com'
 - 'xdtzrx.lemonilo.com'

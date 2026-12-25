@@ -1,9 +1,9 @@
 # Global.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
 # 更新: 2026-12-25 | 共 27257 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/proxy.yaml (26819 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/proxy.yaml (26823 条)
 #   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/gfw.yaml (4550 条)
-#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml (26928 条)
+#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml (26933 条)
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Global/Global.list (201 条)
 #   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt (26907 条)
 #   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/gfw.txt (4493 条)
