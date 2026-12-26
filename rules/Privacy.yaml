@@ -1,8 +1,8 @@
 # Privacy.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-25 | 共 44614 条
+# 更新: 2026-12-26 | 共 44625 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Privacy/Privacy.list (20 条)
-#   - https://easylist-downloads.adblockplus.org/easyprivacy.txt (44678 条)
+#   - https://easylist-downloads.adblockplus.org/easyprivacy.txt (44689 条)
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple.txt (97 条)
 no_resolve: true
 domain_suffix_set:
@@ -6120,6 +6120,7 @@ domain_suffix_set:
 - 'api.bunzlaucastle.com'
 - 'api.country.is'
 - 'api.croct.io'
+- 'api.data.pt.mcclatchy.com'
 - 'api.digitalpiloten.org'
 - 'api.elliehuxtable.com'
 - 'api.fuck.education'
@@ -7083,6 +7084,7 @@ domain_suffix_set:
 - 'apssdc.epoise.com'
 - 'apssdctest.epoise.com'
 - 'aptare.actonservice.com'
+- 'aptimesi.cmsfly.com'
 - 'aptoide-mmp.aptoide.com'
 - 'aptrinsic.com'
 - 'apwip-dev.actonservice.com'
@@ -10571,6 +10573,7 @@ domain_suffix_set:
 - 'd.xapcard.com'
 - 'd10lpsik1i8c69.cloudfront.net'
 - 'd11bdev7tcn7wh.cloudfront.net'
+- 'd142xaskhyz56v.cloudfront.net'
 - 'd169bbxks24g2u.cloudfront.net'
 - 'd16fk4ms6rqz1v.cloudfront.net'
 - 'd16hi2v1mh7lg7.cloudfront.net'
@@ -18102,6 +18105,7 @@ domain_suffix_set:
 - 'insight.redflashgroup.com'
 - 'insight.velocify.com'
 - 'insight.wittkieffer.com'
+- 'insightech.com'
 - 'insightera.com'
 - 'insightgrit.com'
 - 'insights-mxp-cdn.coursecareers.com'
@@ -20780,6 +20784,7 @@ domain_suffix_set:
 - 'lrp7.carrefour-banque.fr'
 - 'lrpoland.wolterskluwer.com'
 - 'lrslovakia.wolterskluwer.com'
+- 'ls.dycdn.net'
 - 'lsdm.co'
 - 'lsfinteractive.com'
 - 'lsixuz.agrifournitures.fr'
@@ -20888,6 +20893,7 @@ domain_suffix_set:
 - 'm-pathy.com'
 - 'm-t.io'
 - 'm-t.topya.com'
+- 'm-tag.tver.jp'
 - 'm-test.papertrail.io'
 - 'm.1gr.cz'
 - 'm.acmgloballab.com'
@@ -26796,6 +26802,7 @@ domain_suffix_set:
 - 'phonetrack.hukumkaikka.in'
 - 'photography.hursey.com'
 - 'photorank.me'
+- 'photos.pixlee.co'
 - 'phpmyadmin.toolmonger.net.jumia.co.tz'
 - 'phpstat.cntcm.com.cn'
 - 'phpstat.com'
@@ -27001,6 +27008,7 @@ domain_suffix_set:
 - 'pl.weinshops.online'
 - 'pla.fwdcdn.com'
 - 'pla.pearlinsurance.com'
+- 'pla.uqload.vc'
 - 'pla.wigglepixel.nl'
 - 'placemypixel.com'
 - 'pladform.ru'
@@ -27518,6 +27526,7 @@ domain_suffix_set:
 - 'prvizg.shurgard.be'
 - 'prx6.destinia.ch'
 - 'przucu.elkjop.no'
+- 'ps.log.rw'
 - 'ps.pmu.fr'
 - 'psbiaf.converse.com'
 - 'psfcnf.ochsnersport.ch'
@@ -34839,6 +34848,7 @@ domain_suffix_set:
 - 'sst.fdiintelligence.com'
 - 'sst.koelewijn.nl'
 - 'sst.leroymerlin.pl'
+- 'sst.merchology.com'
 - 'sst.shopware.com'
 - 'sst.vrijopnaam.nl'
 - 'sstat.3pagen.at'
@@ -39825,6 +39835,7 @@ domain_suffix_set:
 - 'tracker-beam.tempo.co'
 - 'tracker-dot-dfty-optimeeze-leroymerlinfr.appspot.com'
 - 'tracker-dot-optimeeze.appspot.com'
+- 'tracker-ec-force.com'
 - 'tracker-rec.smart-bdash.com'
 - 'tracker-remp.active.radio'
 - 'tracker-remp.premiumtimesng.com'
