@@ -1,7 +1,7 @@
 # ChinaIPs.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-28 | 共 8462 条
+# 更新: 2026-12-29 | 共 8461 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/cncidr.yaml (7169 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/cncidr.yaml (7168 条)
 #   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt (5404 条)
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.yaml (5404 条)
 no_resolve: true
@@ -7948,7 +7948,6 @@ ip_cidr_set:
 - '43.97.0.0/16'
 - '43.98.0.0/15'
 - '44.30.120.0/24'
-- '44.30.131.0/24'
 - '44.30.149.0/24'
 - '44.30.152.0/24'
 - '44.30.164.0/24'

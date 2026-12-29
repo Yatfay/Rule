@@ -1,8 +1,8 @@
 # GlobalAI.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-25 | 共 292 条
+# 更新: 2026-12-29 | 共 294 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/ai.yaml (292 条)
-#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.yaml (253 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/ai.yaml (294 条)
+#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.yaml (255 条)
 no_resolve: true
 domain_set:
 - 'aicode.clients.google.com'
@@ -67,6 +67,7 @@ domain_set:
 - 'production-openaicom-storage.azureedge.net'
 - 'robinfrontend-pa.googleapis.com'
 - 'servd-anthropic-website.b-cdn.net'
+- 'stitch.googleapis.com'
 - 'sydney.bing.com'
 - 'webchannel-alkalimakersuite-pa.clients.google.com'
 - 'webchannel-alkalimakersuite-pa.clients6.google.com'
@@ -266,6 +267,7 @@ domain_suffix_set:
 - 'smoot.apple.com'
 - 'sora.com'
 - 'spicywriter.com'
+- 'stitch.google.com'
 - 'stitch.withgoogle.com'
 - 'suno.ai'
 - 'suno.com'
