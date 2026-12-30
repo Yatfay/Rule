@@ -1,10 +1,10 @@
 # Direct.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-29 | 共 108210 条
+# 更新: 2026-12-30 | 共 108225 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/cn.yaml (105982 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/cn.yaml (105983 条)
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMaxNoIP/ChinaMaxNoIP.list (121 条)
-#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.yaml (108629 条)
-#   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt (108549 条)
+#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.yaml (108644 条)
+#   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt (108564 条)
 # 按集排除名单剔除 1 条上游污染条目（见 build.py EXCLUDES）
 no_resolve: true
 domain_set:
@@ -10519,6 +10519,10 @@ domain_suffix_set:
 - 'allrace.com'
 - 'allred.vip'
 - 'allsafeip.com'
+- 'allsaints.group'
+- 'allsaints.site'
+- 'allsaints.tv'
+- 'allsaintsm.com'
 - 'allsaintsmusic.com'
 - 'allschool.com'
 - 'allschoolcdn.com'
@@ -11752,6 +11756,9 @@ domain_suffix_set:
 - 'aso114.com'
 - 'aso120.com'
 - 'asoasm.com'
+- 'asofme.com'
+- 'asofone.com'
+- 'asofone.xyz'
 - 'asosde.com'
 - 'asosoaiid.com'
 - 'asp168.com'
@@ -12619,6 +12626,7 @@ domain_suffix_set:
 - 'baiduxiaodai.com'
 - 'baiduxiaoshuo.com'
 - 'baiduyangguang.org'
+- 'baiduyijian.com'
 - 'baiduyun.com'
 - 'baiduyun.wiki'
 - 'baiduyuncdn.com'
@@ -17980,6 +17988,7 @@ domain_suffix_set:
 - 'cddscj.com'
 - 'cddsgk.com'
 - 'cddwlkj.com'
+- 'cddyjy.com'
 - 'cdeaa.com'
 - 'cdedu.com'
 - 'cdeledu.com'
@@ -18713,6 +18722,7 @@ domain_suffix_set:
 - 'cgris.net'
 - 'cgrpark.com'
 - 'cgrzzl.com'
+- 'cgsan.com'
 - 'cgsec.com'
 - 'cgsfusion.com'
 - 'cgsoft.net'
@@ -25135,6 +25145,7 @@ domain_suffix_set:
 - 'cys.world'
 - 'cysq.com'
 - 'cystool.com'
+- 'cysuo.com'
 - 'cyswkj.com'
 - 'cyswxa.com'
 - 'cysy-cn.com'
@@ -28287,6 +28298,7 @@ domain_suffix_set:
 - 'doubanio.com'
 - 'doubao-dev.com'
 - 'doubao.com'
+- 'doubao.link'
 - 'doubaoapps.com'
 - 'doubaocdn.com'
 - 'doubaozhidao.com'
@@ -55007,6 +55019,7 @@ domain_suffix_set:
 - 'kdclub.net'
 - 'kdcnu.com'
 - 'kdf.ink'
+- 'kdgalaxy.com'
 - 'kdgcsoft.com'
 - 'kdhaf.com'
 - 'kdhj-edu.net'
@@ -71511,6 +71524,7 @@ domain_suffix_set:
 - 'qianwanku.com'
 - 'qianwen.com'
 - 'qianwenai.com'
+- 'qianwenaiapi.com'
 - 'qianxiangbank.com'
 - 'qianxibj.net'
 - 'qianximiye.com'
@@ -84885,6 +84899,7 @@ domain_suffix_set:
 - 'tencentcloudipv6.com'
 - 'tencentcloudlab.com'
 - 'tencentcloudlive.com'
+- 'tencentcloudmaas.com'
 - 'tencentcloudmarket.com'
 - 'tencentcloudmq.com'
 - 'tencentcloudns.com'

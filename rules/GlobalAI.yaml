@@ -1,8 +1,8 @@
 # GlobalAI.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-29 | 共 294 条
+# 更新: 2026-12-30 | 共 295 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/ai.yaml (294 条)
-#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.yaml (255 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/ai.yaml (295 条)
+#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.yaml (256 条)
 no_resolve: true
 domain_set:
 - 'aicode.clients.google.com'
@@ -179,6 +179,7 @@ domain_suffix_set:
 - 'generativeai.google'
 - 'generativelanguage.googleapis.com'
 - 'githubcopilot.com'
+- 'google.ai'
 - 'grazie.ai'
 - 'grazie.aws.intellij.net'
 - 'grok.com'

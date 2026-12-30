@@ -1,11 +1,11 @@
 # Global.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-29 | 共 27471 条
+# 更新: 2026-12-30 | 共 27478 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/proxy.yaml (27034 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/proxy.yaml (27046 条)
 #   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/gfw.yaml (4591 条)
-#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml (26988 条)
+#   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.yaml (26999 条)
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Global/Global.list (201 条)
-#   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt (27050 条)
+#   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt (27062 条)
 #   - https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/gfw.txt (4537 条)
 no_resolve: true
 domain_set:
@@ -22,6 +22,7 @@ domain_set:
 - 'adeventtracker.spotify.com:@ads'
 - 'adfstat.yandex.ru:@ads'
 - 'adobeereg.com'
+- 'ads-api.twitter.com:@ads'
 - 'ads-gate.wildberries.ru:@ads'
 - 'ads-img.mozilla.org:@ads'
 - 'ads-integration.rustore.ru:@ads'
@@ -114,7 +115,6 @@ domain_set:
 - 'crl.versign.net'
 - 'databank.worldbank.org'
 - 'datarouter.apps.netherrealm.com'
-- 'dc.applicationinsights.azure.com:@telemetry'
 - 'dc.services.visualstudio.com:@telemetry'
 - 'deribit.cdn.prismic.io'
 - 'deutschewelle.h-cdn.com'
@@ -145,7 +145,6 @@ domain_set:
 - 'licdn.cn.cdn20.com'
 - 'link.theplatform.com'
 - 'live-patreon-marketing.pantheonsite.io'
-- 'live.applicationinsights.azure.com:@telemetry'
 - 'log.strm.yandex.ru:@ads'
 - 'loyalnost-adv.ozon.ru:@ads'
 - 'marketing-info.wildberries.ru:@ads'
@@ -242,6 +241,8 @@ domain_set:
 - 'stats.rustore.ru:@ads'
 - 'stats.telega.info:@ads'
 - 'stats.vk-portal.net:@ads'
+- 'stats.wordpress.com:@telemetry'
+- 'stats.wp.com:@telemetry'
 - 'store.ui.com.cn'
 - 'straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com'
 - 'supercell.helpshift.com'
@@ -12930,6 +12931,7 @@ domain_suffix_set:
 - 'institut-tibetain.org'
 - 'instituteofwar.org'
 - 'insuyo.xyz'
+- 'int-azure-api.net'
 - 'intagram.com'
 - 'intagrm.com'
 - 'intc.com'
@@ -16814,6 +16816,7 @@ domain_suffix_set:
 - 'namethatpornad.com'
 - 'namu.wiki'
 - 'nan-net.com'
+- 'nano.org'
 - 'nanopool.org'
 - 'nansen.ai'
 - 'nantobank.co.jp'
@@ -22093,6 +22096,7 @@ domain_suffix_set:
 - 'starott.com'
 - 'starp2p.com'
 - 'starplus.com'
+- 'starrails.com'
 - 'starship-ent.com'
 - 'starsze.icu'
 - 'start.com'
@@ -24044,6 +24048,7 @@ domain_suffix_set:
 - 'usvimosquito.com'
 - 'usvimosquitoproject.com'
 - 'utdstc.com'
+- 'utopia.cool'
 - 'utopianpal.com'
 - 'uug22.com'
 - 'uug23.com'
@@ -24764,6 +24769,7 @@ domain_suffix_set:
 - 'vmwservices.com'
 - 'vmwxw.com'
 - 'vnanchoi.ca'
+- 'vneshtbank.ru'
 - 'vnet.link'
 - 'vnware.net'
 - 'voa.gov'
@@ -25538,6 +25544,7 @@ domain_suffix_set:
 - 'wimpmusic.com'
 - 'windows'
 - 'windows-int.net'
+- 'windows-ppe.net'
 - 'windows.com'
 - 'windows.net'
 - 'windows.nl'
