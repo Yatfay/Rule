@@ -1,7 +1,7 @@
 # Google.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-31 | 共 3958 条
+# 更新: 2027-01-01 | 共 3946 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/google.yaml (3915 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/google.yaml (3905 条)
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Google/Google.list (698 条)
 #   - https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.yaml (986 条)
 #   - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list (25 条)
@@ -1152,19 +1152,7 @@ ip_cidr_set:
 - '136.36.150.0/23'
 - '136.36.152.0/21'
 - '136.36.16.0/20'
-- '136.36.160.0/22'
-- '136.36.164.0/23'
-- '136.36.166.0/24'
-- '136.36.167.0/26'
-- '136.36.167.113/32'
-- '136.36.167.114/31'
-- '136.36.167.116/30'
-- '136.36.167.120/29'
-- '136.36.167.128/25'
-- '136.36.167.64/27'
-- '136.36.167.96/28'
-- '136.36.168.0/21'
-- '136.36.176.0/20'
+- '136.36.160.0/19'
 - '136.36.192.0/19'
 - '136.36.224.0/21'
 - '136.36.232.0/29'

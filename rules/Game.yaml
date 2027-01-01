@@ -1,7 +1,7 @@
 # Game.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2026-12-25 | 共 1402 条
+# 更新: 2027-01-01 | 共 1405 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
-#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/games.yaml (1320 条)
+#   - https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/egern/games.yaml (1323 条)
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Game/Game.list (612 条)
 no_resolve: true
 domain_set:
@@ -240,6 +240,7 @@ domain_suffix_set:
 - 'blzmedia-a.akamaihd.net'
 - 'blznav.akamaized.net'
 - 'blzstatic.cn'
+- 'blzstatic.com'
 - 'bnet.163.com'
 - 'bnetcmsus-a.akamaihd.net'
 - 'bnetproduct-a.akamaihd.net'
@@ -533,6 +534,7 @@ domain_suffix_set:
 - 'hycdn.cn'
 - 'hycdn.com'
 - 'hygxbgd.com'
+- 'hyhudong.com'
 - 'hypergryph.cn'
 - 'hypergryph.com'
 - 'hypergryph.com.cn'
@@ -657,6 +659,7 @@ domain_suffix_set:
 - 'maindown4399.com'
 - 'majsoul-hk-client.cn-hongkong.log.aliyuncs.com'
 - 'makearmanotwar.com'
+- 'manjuu.com'
 - 'marioandluigidreamteam.com'
 - 'mariobroswii.com'
 - 'mariokart.cn'
