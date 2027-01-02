@@ -1,8 +1,8 @@
 # Privacy.yaml — Egern 原生规则集，由 Yatfay/rule 自动构建
-# 更新: 2027-01-01 | 共 44627 条
+# 更新: 2027-01-02 | 共 44632 条
 # 来源（合并去重，冲突裁决：后缀集优先；IP 段聚合、被父域覆盖的冗余裁剪）:
 #   - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Privacy/Privacy.list (20 条)
-#   - https://easylist-downloads.adblockplus.org/easyprivacy.txt (44691 条)
+#   - https://easylist-downloads.adblockplus.org/easyprivacy.txt (44696 条)
 #   - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple.txt (97 条)
 no_resolve: true
 domain_suffix_set:
@@ -10638,6 +10638,7 @@ domain_suffix_set:
 - 'd2oh4tlt9mrke9.cloudfront.net'
 - 'd2pozfvrp52dk4.cloudfront.net'
 - 'd2pt12ct4kmq21.cloudfront.net'
+- 'd2q7q67367cbre.cloudfront.net'
 - 'd2r1yp2w7bby2u.cloudfront.net'
 - 'd2rnkf2kqy5m6h.cloudfront.net'
 - 'd2t77mnxyo7adj.cloudfront.net'
@@ -27415,6 +27416,7 @@ domain_suffix_set:
 - 'prod.ew.srp.navigacloud.com'
 - 'prod.fennec.atp.fox'
 - 'prod.nitrosniffer.ottogroup.io'
+- 'prod.pyxis.atp.fox'
 - 'prod.tahoe-analytics.publishers.advertising.a2z.com'
 - 'prod.tracking.refinitiv.com'
 - 'proditor.sparda.de'
@@ -28755,6 +28757,7 @@ domain_suffix_set:
 - 'rztrkr.com'
 - 's-adobe.wacoal.jp'
 - 's-adobeanalytics.vice.com'
+- 's-cdn.anthropic.com'
 - 's-omniture.yell.com'
 - 's-onetag.com'
 - 's-sitecatalyst.work.shiseido.co.jp'
@@ -34848,6 +34851,7 @@ domain_suffix_set:
 - 'sst.colemanfurniture.com'
 - 'sst.cooperativa.cl'
 - 'sst.fdiintelligence.com'
+- 'sst.gocar.be'
 - 'sst.koelewijn.nl'
 - 'sst.leroymerlin.pl'
 - 'sst.merchology.com'
@@ -36425,6 +36429,7 @@ domain_suffix_set:
 - 'strawberry.basf.com'
 - 'stream-log.dditscdn.com'
 - 'stream.corporatefinanceinstitute.com'
+- 'stream.sociofyme.com'
 - 'streams.cablecar.sph.com.sg'
 - 'streamsend.com'
 - 'streamstats.prd.dlive.tv'
